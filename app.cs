@@ -7,7 +7,7 @@ using System;
     }
 static void Main() {
            Console.WriteLine("Калькулятор v2.0");
-           Console.WriteLine("Разность: " + Subtract(40, 12));
+           Console.WriteLine("Разность: " + Subtract(40, 15));
        }
    }
        
